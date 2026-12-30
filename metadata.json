@@ -1,0 +1,6 @@
+{
+  "name": "Meridian LLM Gateway",
+  "description": "Unified enterprise LLM gateway control plane for multi-team routing, automatic failover, circuit breakers, centralized PII redaction, per-team cost budgets, trace logging, and evaluated model promotion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
